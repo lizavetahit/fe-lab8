@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Огляди ігор | Gamer, ЛР №8, варіант 6</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header class="header">
+        <div class="container header__row">
+            <a class="logo" href="index.html">Gamer<span>.</span></a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="burger" aria-label="Меню"><span></span></label>
+
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li class="has-sub">
+                        <a href="games.html">Ігри <i class="chev"></i></a>
+                        <ul class="sub">
+                            <li><a href="#gta6">GTA 6</a></li>
+                            <li><a href="#cs2">Counter-Strike 2</a></li>
+                            <li><a href="#dota2">Dota 2</a></li>
+                        </ul>
+                    </li>
+                    <li><a class="active" href="games.html">Огляди</a></li>
+                    <li><a href="index.html#contact">Контакти</a></li>
+                </ul>
+                <a class="btn btn--pill nav__btn" href="index.html#contact">Приєднатися</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+       
+        <section class="page-hero">
+            <div class="container">
+                <h1>Огляди ігор</h1>
+                <p>Три гри, у які грає весь світ, та добірка інших хітів від редакції Gamer.</p>
+                <nav class="page-nav" aria-label="Розділи сторінки">
+                    <a href="#gta6">GTA 6</a>
+                    <a href="#cs2">Counter-Strike 2</a>
+                    <a href="#dota2">Dota 2</a>
+                    <a href="#others">Інші ігри</a>
+                </nav>
+            </div>
+        </section>
+
+        
+        <section class="game" id="gta6">
+            <div class="container game__row">
+                <div class="game__img pic pic--gta6" role="img" aria-label="GTA 6"></div>
+                <div class="game__text">
+                    <span class="tag">Відкритий світ</span>
+                    <h2>GTA 6</h2>
+                    <p>Велике місто, яскраві персонажі та свобода дій. Можна виконувати сюжетні місії, досліджувати вулиці або просто насолоджуватися атмосферою. Улюблена серія мільйонів геймерів.</p>
+                    <ul class="game__info">
+                        <li><b>Режим:</b> одиночна гра + онлайн</li>
+                        <li><b>Оцінка редакції:</b> 9.5 / 10</li>
+                    </ul>
+                    <div class="bar" aria-hidden="true"><i style="width: 95%"></i></div>
+                    <a class="btn btn--orange" href="index.html">Повернутися на головну</a>
+                </div>
+            </div>
+        </section>
+
+       
+        <section class="game game--alt" id="cs2">
+            <div class="container game__row">
+                <div class="game__img pic pic--cs2" role="img" aria-label="Counter-Strike 2"></div>
+                <div class="game__text">
+                    <span class="tag">Шутер</span>
+                    <h2>Counter-Strike 2</h2>
+                    <p>Командний тактичний шутер: дві команди змагаються в раундах, купують спорядження та виконують цілі. Одна з найпопулярніших кіберспортивних дисциплін.</p>
+                    <ul class="game__info">
+                        <li><b>Режим:</b> онлайн, команда 5 на 5</li>
+                        <li><b>Оцінка редакції:</b> 9.2 / 10</li>
+                    </ul>
+                    <div class="bar" aria-hidden="true"><i style="width: 92%"></i></div>
+                    <a class="btn btn--orange" href="index.html">Повернутися на головну</a>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="game" id="dota2">
+            <div class="container game__row">
+                <div class="game__img pic pic--dota2" role="img" aria-label="Dota 2"></div>
+                <div class="game__text">
+                    <span class="tag">MOBA</span>
+                    <h2>Dota 2</h2>
+                    <p>Стратегічна командна гра: оберіть героя, прокачуйте його, збирайте предмети й знищте споруди суперника. Потребує злагодженості та швидкого мислення.</p>
+                    <ul class="game__info">
+                        <li><b>Режим:</b> онлайн, команда 5 на 5</li>
+                        <li><b>Оцінка редакції:</b> 9.0 / 10</li>
+                    </ul>
+                    <div class="bar" aria-hidden="true"><i style="width: 90%"></i></div>
+                    <a class="btn btn--orange" href="index.html">Повернутися на головну</a>
+                </div>
+            </div>
+        </section>
+
+       
+        <section class="others" id="others">
+            <div class="container">
+                <h2>Інші ігри від редакції</h2>
+                <div class="others__grid">
+                    <article class="g-card">
+                        <div class="pic pic--witcher3" role="img" aria-label="The Witcher 3"></div>
+                        <div><span class="tag">RPG</span><h3>The Witcher 3</h3><p>Фантастична пригода з глибоким сюжетом.</p></div>
+                    </article>
+                    <article class="g-card">
+                        <div class="pic pic--minecraft" role="img" aria-label="Minecraft"></div>
+                        <div><span class="tag">Пісочниця</span><h3>Minecraft</h3><p>Будуйте, досліджуйте та виживайте у світі з блоків.</p></div>
+                    </article>
+                    <article class="g-card">
+                        <div class="pic pic--fc" role="img" aria-label="EA Sports FC"></div>
+                        <div><span class="tag">Спорт</span><h3>EA Sports FC</h3><p>Футбольні матчі, турніри та командна гра.</p></div>
+                    </article>
+                    <article class="g-card">
+                        <div class="pic pic--valorant" role="img" aria-label="Valorant"></div>
+                        <div><span class="tag">Шутер</span><h3>Valorant</h3><p>Тактичний шутер зі здібностями героїв.</p></div>
+                    </article>
+                    <article class="g-card">
+                        <div class="pic pic--lol" role="img" aria-label="League of Legends"></div>
+                        <div><span class="tag">MOBA</span><h3>League of Legends</h3><p>Три лінії, сотні чемпіонів і командні бої.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+       
+        <section class="cta">
+            <div class="container">
+                <h2>Приєднуйтесь до спільноти Gamer</h2>
+                <p>Читайте огляди, обговорюйте улюблені ігри та знаходьте команду для матчів.</p>
+                <a class="btn btn--orange" href="index.html#contact">Приєднатися</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">© 2026 Gamer</div>
+    </footer>
+
+</body>
+</html>

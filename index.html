@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хитрук Є.І., група ІА-42, ЛР №8, варіант 6</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   
+    <header class="header">
+        <div class="container header__row">
+            <a class="logo" href="#">Gamer<span>.</span></a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="burger" aria-label="Меню"><span></span></label>
+
+            <nav class="nav">
+                <ul>
+                    <li><a class="active" href="#">Головна</a></li>
+                    <li class="has-sub">
+                        <a href="#">Ігри <i class="chev"></i></a>
+                        <ul class="sub">
+                            <li><a href="games.html#gta6">GTA 6</a></li>
+                            <li><a href="games.html#cs2">Counter-Strike 2</a></li>
+                            <li><a href="games.html#dota2">Dota 2</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="games.html">Огляди</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+                <a class="btn btn--pill nav__btn" href="#contact">Приєднатися</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        
+        <section class="hero">
+            <div class="container">
+                <h1>Усе про найкращі ігри <br>в одному місці</h1>
+                <p>Новини, огляди та велика спільнота геймерів: GTA 6, Counter-Strike 2, Dota 2 та інші хіти.</p>
+                <a class="play" href="games.html" aria-label="Перейти до сторінки ігор" title="Перейти до сторінки ігор"></a>
+            </div>
+        </section>
+
+        
+        <section class="mock-wrap">
+            <div class="container">
+                <div class="mock">
+                    <div class="mock__nav">
+                        <span class="mock__logo">GTA 6</span>
+                        <ul>
+                            <li><a class="active" href="#">Головна</a></li>
+                            <li><a href="#">Ігри <i class="chev"></i></a></li>
+                            <li><a href="#">Огляди</a></li>
+                            <li><a href="#">Контакти</a></li>
+                            <li><a class="btn btn--black" href="games.html">До огляду</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mock__body">
+                        <img class="mock__img" src="images/band.svg" alt="Нічне місто в стилі відкритого світу">
+
+                        <div class="mock__text">
+                            <span class="mock__quote">“</span>
+                            <h2>Відкритий світ<br>нового покоління<br><b>GTA 6.</b></h2>
+                            <div class="author">
+                                <img src="images/avatar.svg" alt="Автор огляду">
+                                <span>Олексій Гравець</span>
+                            </div>
+                        </div>
+
+                        <div class="quote-box">
+                            <h3>Дізнатися більше</h3>
+                            <p>Сонячні вулиці, великі кримінальні історії та мільйони годин пригод у величезному місті.</p>
+                            <a class="btn btn--black" href="games.html#gta6">Огляд гри</a>
+                        </div>
+                    </div>
+
+                    <div class="mock__share">
+                        <span>Поділись з друзями!</span>
+                        <a class="circle" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">f</a>
+                        <a class="circle" href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">t</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="achievements">
+            <div class="container">
+                <h4 class="small-title">Наші досягнення</h4>
+                <div class="stats">
+                    <div><strong>4M+</strong><span>Гравців</span></div>
+                    <div><strong>3K+</strong><span>Оглядів</span></div>
+                    <div><strong>20K+</strong><span>Відгуків</span></div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="brands">
+            <div class="container">
+                <h4 class="small-title">Нам довіряють улюблені ігрові бренди</h4>
+                <div class="brands__row">
+                    <span class="b1">STEAM</span>
+                    <span class="b2">ROCKSTAR</span>
+                    <span class="b3">Valve</span>
+                    <span class="b4">Twitch</span>
+                    <span class="b1">STEAM</span>
+                    <span class="b2">ROCKSTAR</span>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="features" id="features">
+            <div class="container features__row">
+                <img class="features__img" src="images/feature.svg" alt="Ігровий геймпад">
+                <div class="features__list">
+                    <article class="item item--active">
+                        <h5>GTA 6 — відкритий світ без меж</h5>
+                        <p>Величезне місто, живий світ і сюжет, який затягує з перших хвилин. Дізнайтеся, чим новинка вражає гравців.</p>
+                    </article>
+                    <article class="item">
+                        <h5>Counter-Strike 2 — тактика й точність</h5>
+                        <p>Командні раунди, нова графіка та кіберспортивні турніри. Усе, щоб підвищити свій рівень гри.</p>
+                    </article>
+                    <article class="item">
+                        <h5>Dota 2 — стратегія та командна гра</h5>
+                        <p>Герої, предмети й тисячі комбінацій. Гайди та поради для новачків і досвідчених гравців.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+       
+        <section class="dark-wrap" id="games">
+            <div class="container">
+                <div class="dark">
+                    <h2>Три гри, у які грає весь світ</h2>
+                    <div class="dark__cards">
+                        <article>
+                            <div class="pic pic--gta6" role="img" aria-label="GTA 6"></div>
+                            <h5>GTA 6: нова ера</h5>
+                            <p>Великий відкритий світ, динамічна історія та неймовірна атмосфера.</p>
+                        </article>
+                        <article>
+                            <div class="pic pic--cs2" role="img" aria-label="Counter-Strike 2"></div>
+                            <h5>Counter-Strike 2: тактика</h5>
+                            <p>Командні перестрілки, де кожне рішення і кожен постріл важливі.</p>
+                        </article>
+                        <article>
+                            <div class="pic pic--dota2" role="img" aria-label="Dota 2"></div>
+                            <h5>Dota 2: стратегія</h5>
+                            <p>Битви героїв на арені, де перемагає найкраща командна гра.</p>
+                        </article>
+                    </div>
+                    <a class="btn btn--orange" href="games.html">Спробувати</a>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="services">
+            <div class="container">
+                <h2>Чому геймери обирають нас</h2>
+                <div class="services__row">
+                    <article>
+                        <img src="images/s1.svg" alt="">
+                        <h5>Огляди та новини щодня</h5>
+                        <p>Свіжі новини зі світу ігор, чесні огляди та поради від справжніх геймерів.</p>
+                    </article>
+                    <article class="card">
+                        <img src="images/s2.svg" alt="">
+                        <h5>Турніри та розклад матчів</h5>
+                        <p>Слідкуйте за кіберспортивними змаганнями з CS2 та Dota 2 і не пропускайте жодного матчу.</p>
+                        <a href="games.html#cs2">Докладніше</a>
+                    </article>
+                    <article>
+                        <img src="images/s3.svg" alt="">
+                        <h5>Дружня спільнота гравців</h5>
+                        <p>Знаходьте команду, обговорюйте ігри та діліться власними досягненнями.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="review" id="contact">
+            <div class="container review__row">
+                <img src="images/review.svg" alt="Геймери">
+                <blockquote>
+                    <p>“Тут я знайшов команду для CS2 та нових друзів. Огляди чесні, новини швидкі, а спільнота — найкраща. Це справжній рай для геймерів, які люблять GTA 6 і Dota 2.“</p>
+                    <cite><em>Хитрук Ліза</em><br>Кіберспортсмен-любитель, ІА-42</cite>
+                </blockquote>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">© 2026 Gamer</div>
+    </footer>
+
+</body>
+</html>
